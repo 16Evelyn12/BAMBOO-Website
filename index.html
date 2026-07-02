@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BAMBOO 導覽列</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Banner -->
+  <header class="banner">
+    <a class="logo" href="index.html">
+      <img src="https://lh3.googleusercontent.com/d/1lWrtLZPi9erNUX3yUniktyNwgpP9t93G" alt="BAMBOO Logo">
+    </a>
+
+    <button class="hamburger" id="hamburgerBtn" aria-label="開啟選單" aria-expanded="false">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </header>
+
+  <!-- Overlay -->
+  <div class="overlay" id="overlay"></div>
+
+  <!-- Slide-in Menu -->
+  <nav class="side-menu" id="sideMenu">
+    <a href="brand.html">品牌介紹</a>
+    <a href="join.html">加入我們</a>
+    <a href="photos.html">相關照片</a>
+    <a href="contact.html">歡迎提問</a>
+  </nav>
+
+  <main>
+
+    <!-- ============ 開頭 Hero ============ -->
+    <section class="hero">
+      <img class="hero-photo" src="https://lh3.googleusercontent.com/d/1-zb7lgvpZ8NCP6anwVwhVWq2uE2OeH95" alt="開頭照片">
+      <div class="hero-text">
+        <span class="type-char" style="animation-delay:0.1s">哈</span><span class="type-char" style="animation-delay:0.3s">囉</span><span class="type-char" style="animation-delay:0.5s">你</span><span class="type-char" style="animation-delay:0.7s">好</span><span class="type-char" style="animation-delay:0.9s">!</span>
+      </div>
+    </section>
+
+    <div class="mascot-wrap">
+      <img src="https://lh3.googleusercontent.com/d/1Zj_0Xf1ENDvj95nGogLtNFy77SjDARVm" alt="BAMBOO 吉祥物">
+    </div>
+
+    <!-- ============ BAMBOO 介紹文字 ============ -->
+    <section class="intro">
+      <h2>「我們是誰」</h2>
+      <p>我們是即將進駐雲科大的校內外送團隊，取名為【BAMBOO】代表強韌、四季常青與不怕艱苦的毅力，因為我們將提供最舒適外送體驗，不畏風雨使命必達~ 將美味餐點送達您手中!</p>
+    </section>
+
+    <!-- ============ 訂餐流程按鈕 + learn more ============ -->
+    <div class="flow-cta">
+      <div class="flow-btn">訂餐流程</div>
+      <button class="learn-more-btn" id="learnMoreBtn" aria-expanded="false" aria-controls="orderFlow">
+        <span class="triangle"></span>
+        <span class="label">了解更多</span>
+      </button>
+    </div>
+
+    <!-- ============ 完整訂餐流程（block 排列，預設收合） ============ -->
+    <div class="order-flow" id="orderFlow">
+
+      <!-- 小標題1：選擇校內送達位置 -->
+      <section>
+        <div class="sub-heading">選擇校內送達位置</div>
+        <p class="body-text">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="#636d6b" stroke-width="2">
+            <path d="M12 21s-7-6.5-7-11a7 7 0 1 1 14 0c0 4.5-7 11-7 11z"/>
+            <circle cx="12" cy="10" r="2.5"/>
+          </svg>
+          APP定位在雲科校內即可啟用BAMBOO校內外送
+        </p>
+
+        <div class="step-block">
+          <p class="body-text">找到雲科合作選項</p>
+          <img src="https://lh3.googleusercontent.com/d/1UiSViozRiX_NUAh0uigMnCa9_UemaDN6" alt="找到雲科合作選項">
+        </div>
+
+        <div class="step-block">
+          <p class="body-text">選擇指定校內位置</p>
+          <img src="https://lh3.googleusercontent.com/d/1Ll0_5x5tGesIEsdCWmsRZqK9wGn2UBQQ" alt="選擇指定校內位置">
+        </div>
+
+        <div class="step-block">
+          <p class="body-text">設定完成!</p>
+          <img src="https://lh3.googleusercontent.com/d/1wjdpGhz9fec-99cMRD8eFCqp7jySCdnc" alt="設定完成">
+        </div>
+
+        <p class="body-text" style="margin-top:32px; margin-bottom:4px;">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="#636d6b" stroke-width="2">
+            <path d="M12 2 1 21h22L12 2z"/>
+            <line x1="12" y1="9" x2="12" y2="14"/>
+            <circle cx="12" cy="17" r="0.8" fill="#636d6b"/>
+          </svg>
+          需注意點餐時段!
+        </p>
+        <p class="body-text" style="margin-top:4px;">周一~周五 12:00~13:00 + 17:00~19:00；寒暑假與例假日無外送服務</p>
+      </section>
+
+      <!-- 小標題2：熊貓送餐至轉運點保溫箱 -->
+      <section>
+        <div class="sub-heading">熊貓送餐至轉運點保溫箱</div>
+        <div class="relay-buttons">
+          <div class="relay-item">
+            <div class="relay-btn">校門口</div>
+            <div class="relay-photo">
+              <img src="https://lh3.googleusercontent.com/d/1D93SFwp_kiolKhIWt9NY-vKoPFajuBl0" alt="校門口保溫箱">
+            </div>
+          </div>
+          <div class="relay-item">
+            <div class="relay-btn">龍潭路</div>
+            <div class="relay-photo">
+              <img src="https://lh3.googleusercontent.com/d/1pp1hDQk4bICxueINQMX7Xq7aud2SDATa" alt="龍潭路保溫箱">
+            </div>
+          </div>
+          <div class="relay-item">
+            <div class="relay-btn">南側門</div>
+            <div class="relay-photo">
+              <img src="https://lh3.googleusercontent.com/d/1ecYZqcHSq8NfqdkYRQ-vEm8c0TKwRMN_" alt="南側門保溫箱">
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 小標題3：校內外送（Grid 排列） -->
+      <section>
+        <div class="sub-heading">校內外送</div>
+        <div class="case-grid">
+          <div class="case">
+            <p><strong>情況一：校內外送</strong></p>
+            <p class="step-line">校內外送員掃碼取餐</p>
+            <span class="mini-triangle"></span>
+            <p class="step-line">騎Moovo電輔車</p>
+            <span class="mini-triangle"></span>
+            <p class="step-line">直接送到校園各處</p>
+          </div>
+          <div class="case">
+            <p><strong>情況二：雨天校內外送<br>每單加收30元，共60元</strong></p>
+            <p class="step-line">校內外送員掃碼取餐</p>
+            <span class="mini-triangle"></span>
+            <p class="step-line">騎Moovo電輔車</p>
+            <span class="mini-triangle"></span>
+            <p class="step-line">直接送到校園各處</p>
+          </div>
+          <div class="case">
+            <p><strong>情況三：非上班時段</strong></p>
+            <p class="step-line">訂餐者自行至保溫箱掃碼取餐</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 小標題4：享用美食 -->
+      <section>
+        <div class="sub-heading">享用美食!</div>
+        <p style="color: var(--green); font-weight: bold; margin-top: 12px;">是不是很簡單呢? 趕快來使用看看吧</p>
+      </section>
+
+    </div>
+
+  </main>
+
+  <!-- ============ Foot ============ -->
+  <footer class="site-foot">
+    <p>BAMBOO小語</p>
+    <p>「 在foodpanda上班、跟moovo合作，賺雲科大的錢 」<br>©2026 BAMBOO.com</p>
+  </footer>
+
+  <script src="script.js"></script>
+
+</body>
+</html>

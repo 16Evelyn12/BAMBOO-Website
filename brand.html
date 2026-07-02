@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>品牌介紹 | BAMBOO</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Banner -->
+  <header class="banner">
+    <a class="logo" href="index.html">
+      <img src="https://lh3.googleusercontent.com/d/1lWrtLZPi9erNUX3yUniktyNwgpP9t93G" alt="BAMBOO Logo">
+    </a>
+
+    <button class="hamburger" id="hamburgerBtn" aria-label="開啟選單" aria-expanded="false">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </header>
+
+  <!-- Overlay -->
+  <div class="overlay" id="overlay"></div>
+
+  <!-- Slide-in Menu -->
+  <nav class="side-menu" id="sideMenu">
+    <a href="brand.html">品牌介紹</a>
+    <a href="join.html">加入我們</a>
+    <a href="photos.html">相關照片</a>
+    <a href="contact.html">歡迎提問</a>
+  </nav>
+
+  <main>
+    <!-- ================================================================= -->
+  <!-- ========================= 品牌介紹 ============================== -->
+  <!-- ================================================================= -->
+  <section id="brand" class="sub-page">
+    <h1 class="section-title">品牌介紹</h1>
+    <hr class="info-divider">
+    <br><br>
+
+    <!-- 故事 -->
+    <div class="grid-3x1">
+      <div class="cell-a cell-center-wrap">
+        <h2 class="big-title">為什麼是<br>「竹子」</h2>
+      </div>
+      <div class="cell-b cell-center-wrap align-left-text">
+        <p class="sub-title" style="line-height: 2.4;">綠色 - moovo<br>竹子 - 綠色 - 熊貓好夥伴<br>熊貓 - foodpanda</p>
+      </div>
+      <div class="cell-c">
+        <h3 class="sub-title">代表意義</h3>
+        <p>竹子在民俗上代表強韌生命力，四季常青，象徵著長壽與不畏艱難的毅力，這代表：「我們不分春夏秋冬都會將外送美食送達到你手中~~~~」及「我們不畏風雨、使命必達」</p>
+      </div>
+    </div>
+
+    <!-- 視覺 -->
+    <hr class="grid-divider">
+    <br><br>
+    <div class="grid-3x1">
+      <div class="cell-a cell-center-wrap align-left-text">
+        <h2 class="big-title">BAMBOO<br>誕生的秘密</h2>
+      </div>
+      <div class="cell-bc">
+        <img src="https://lh3.googleusercontent.com/d/1XJOm515kFbAHZTByda-U1wmAvnOkeekp" alt="BAMBOO誕生的秘密">
+        <p style="text-align:center;">竹子 + BAMBOO中OO為眼睛 + 靈活的手腳就完成啦</p>
+      </div>
+    </div>
+
+    <!-- 標準字介紹 -->
+    <hr class="grid-divider">
+    <br><br>
+    <h2 class="big-title" style="text-align:center;">標準字介紹</h2>
+    <div class="v-scroll">
+      <img src="https://lh3.googleusercontent.com/d/1iTItqoJ6xq9zlQJGbxt1gtptNZBEBMk6" alt="標準字1">
+      <img src="https://lh3.googleusercontent.com/d/14rWTkvp6I5afsVfGlvcxuTC0GgC2jIA9" alt="標準字2">
+      <img src="https://lh3.googleusercontent.com/d/189kElDrJ-N1d6qzlx2RunMWEsDQE4H1C" alt="標準字3">
+    </div>
+    <p class="caption-center" style="text-align:center;">參考moovo字體設計的圓潤清爽造型，參考竹子切面扁長造型、竹節弧度融入字中，修改為符合BAMBOO形象</p>
+
+    <!-- 標準色 -->
+    <hr class="grid-divider">
+    <br><br>
+    <h2 class="big-title" style="text-align:center;">標準色</h2>
+    <div class="color-swatch-row">
+      <div class="swatch-item">
+        <img class="swatch-img" src="https://lh3.googleusercontent.com/d/12c113lMIIlDy_sZ6wg5kmmSD3q_MDibQ" alt="標準色 a6cd4c">
+        <p class="caption-italic">#a6cd4c</p>
+      </div>
+      <div class="swatch-item">
+        <img class="swatch-img" src="https://lh3.googleusercontent.com/d/1aDVRpFUrgaLSstP3P5CUTRJmv55PXt1C" alt="標準色 636d6b">
+        <p class="caption-italic">#636d6b</p>
+      </div>
+      <div class="swatch-item">
+        <img class="swatch-img" src="https://lh3.googleusercontent.com/d/1g4Y0ZWMlryGPZeKVCDEnpkKF7A5HH_Qf" alt="標準色 FFFFFF">
+        <p class="caption-italic">#FFFFFF</p>
+      </div>
+    </div>
+
+    <!-- 創辦人 -->
+    <hr class="grid-divider">
+    <br><br>
+    <h2 class="big-title" style="text-align:center;">創辦人</h2>
+    <div class="founder-single-photo">
+      <img src="https://lh3.googleusercontent.com/d/1In3gaJfiTas57lbSvs5elwu_PbW-UTDN" alt="創辦人">
+    </div>
+    <button class="detail-link" id="founderDetailLink">詳細內容</button>
+  </section>
+  </main>
+
+  <!-- ===== 創辦人介紹彈窗 ===== -->
+  <div class="founder-modal" id="founderModal">
+    <button class="modal-close" id="founderClose" aria-label="關閉">✕</button>
+    <div class="founder-inner">
+      <h2>
+        <svg class="icon-inline founder-heading-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="8.5" cy="9" r="3"/>
+          <path d="M2.5 19c0-3 2.7-5.2 6-5.2s6 2.2 6 5.2"/>
+          <circle cx="16.5" cy="8" r="2.5"/>
+          <path d="M15.5 13.2c2.7.3 4.5 2.2 4.5 4.8"/>
+        </svg>
+        創辦團隊
+      </h2>
+      <p>由一群雲林科技大學學生與畢業校友組織的新創團隊，發現在叫外送至學校時，常常產生許多不必要等待時間，平常在大太陽下等就夠折磨的，大雨天更不方便，為了帶來更舒適的體驗，團隊成員決定聯手出擊，提供一個更便利的外送環境!</p>
+      <div class="team-grid">
+        <div class="team-member">
+          <img src="https://lh3.googleusercontent.com/d/1FLPV03ugp1fOUmLgXzbfQm5CGNwGJ4Mj" alt="張wifi">
+          <p><strong>張wifi</strong>／視覺、設計、創意文案</p>
+        </div>
+        <div class="team-member">
+          <img src="https://lh3.googleusercontent.com/d/1YR3ThbcxEW1Ti0RqXEz8cVIlK2ivwYwu" alt="田中小林">
+          <p><strong>田中小林</strong>／數據分析師、策略企劃</p>
+        </div>
+        <div class="team-member">
+          <img src="https://lh3.googleusercontent.com/d/1TyMNFpm34D3cOvojDEDsZqDMAAnkSCZs" alt="阿福瑞德元">
+          <p><strong>阿福瑞德元</strong>／企劃總監</p>
+        </div>
+        <div class="team-member">
+          <img src="https://lh3.googleusercontent.com/d/1jw1ya43E2l07dIZGNIESjib6TsvY_A3M" alt="艾力克斯廖">
+          <p><strong>艾力克斯廖</strong>／他是警衛</p>
+        </div>
+      </div>
+      <img class="founder-footer-logo" src="https://lh3.googleusercontent.com/d/1qw3TXyvUEWOLC7lfUag5OGFdElknfpjW" alt="BAMBOO 標誌">
+    </div>
+  </div>
+
+  <!-- ============ Foot ============ -->
+  <footer class="site-foot">
+    <p>BAMBOO小語</p>
+    <p>「 在foodpanda上班、跟moovo合作，賺雲科大的錢 」<br>©2026 BAMBOO.com</p>
+  </footer>
+
+  <script src="script.js"></script>
+
+</body>
+</html>

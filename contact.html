@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>歡迎提問 | BAMBOO</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Banner -->
+  <header class="banner">
+    <a class="logo" href="index.html">
+      <img src="https://lh3.googleusercontent.com/d/1lWrtLZPi9erNUX3yUniktyNwgpP9t93G" alt="BAMBOO Logo">
+    </a>
+
+    <button class="hamburger" id="hamburgerBtn" aria-label="開啟選單" aria-expanded="false">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </header>
+
+  <!-- Overlay -->
+  <div class="overlay" id="overlay"></div>
+
+  <!-- Slide-in Menu -->
+  <nav class="side-menu" id="sideMenu">
+    <a href="brand.html">品牌介紹</a>
+    <a href="join.html">加入我們</a>
+    <a href="photos.html">相關照片</a>
+    <a href="contact.html">歡迎提問</a>
+  </nav>
+
+  <main>
+    <!-- ================================================================= -->
+  <!-- ========================= 歡迎提問 ============================== -->
+  <!-- ================================================================= -->
+  <section id="contact" class="sub-page contact-section">
+    <div class="contact-left">
+      <div class="speech-bubble">
+        <div class="feedback-cloud">
+          <span class="feedback-item">「等餐終於不用曬太陽了!」</span>
+          <span class="feedback-item">「下雨天也能準時吃到熱飯」</span>
+          <span class="feedback-item">「校門口取餐超方便」</span>
+          <span class="feedback-item">「時薪不錯，上課空堂就能兼職」</span>
+          <span class="feedback-item">「希望未來能擴大服務範圍!」</span>
+        </div>
+      </div>
+    </div>
+    <div class="contact-right">
+      <form onsubmit="return false;">
+        <div>
+          <label for="phone">手機號碼</label>
+          <input type="tel" id="phone" name="phone" placeholder="請輸入手機號碼">
+        </div>
+        <div>
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="請輸入Email">
+        </div>
+        <div>
+          <label for="nickname">暱稱</label>
+          <input type="text" id="nickname" name="nickname" placeholder="請輸入暱稱">
+        </div>
+        <div>
+          <label for="age">年紀</label>
+          <input type="number" id="age" name="age" placeholder="請輸入年紀">
+        </div>
+        <div>
+          <label for="message">想對我們說什麼</label>
+          <textarea id="message" name="message" rows="4" placeholder="請輸入內容"></textarea>
+        </div>
+        <button type="submit">送出</button>
+      </form>
+    </div>
+  </section>
+  </main>
+
+  <!-- ============ Foot ============ -->
+  <footer class="site-foot">
+    <p>BAMBOO小語</p>
+    <p>「 在foodpanda上班、跟moovo合作，賺雲科大的錢 」<br>©2026 BAMBOO.com</p>
+  </footer>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
